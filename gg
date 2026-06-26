@@ -1,0 +1,2 @@
+<!DOCTYPE html> <html> <head> <script> // kakaopay://money/to/bank?bank_code=090&bank_account_number=3333377959097&amount=
+window.location.href = "kakaopay://money/to/bank?bank_code=090&bank_account_number=3333377959097&amount="; </script> </head> <body> 송금 화면으로 이동 중입니다... </body> </html>
